@@ -136,6 +136,31 @@ export const projects = [
     ],
   },
   {
+    id: 'daedalus',
+    title: 'Daedalus',
+    role: 'Designer & developer',
+    tags: ['web'],
+    stack: ['TypeScript', 'React', 'Vite'],
+    summary:
+      'Puzzles for tabletop games: build one, send the players a link, and they solve it in their own browser — with the answer never in the link.',
+    body: [
+      'Five kinds so far, each with its own maker. Turning discs of stone, rimmed in bronze, where names are spelled across the contacts where the discs meet. A word to guess, marked letter by letter or only right and wrong. A maze to escape — lit, by lantern light, or in the dark, where the players see only the cells beside them. A floor of five-foot squares, some trapped, crossed by minesweeper&rsquo;s rules. And pedestals whose riddles are answered by setting the right object on each. Every one ends the same way: a title, an introduction, a line for when they solve it, and a link to send.',
+      'The constraint that shapes all of it is that the link cannot hold the answer. A player link carries the puzzle as it starts plus fingerprints to check guesses against, and progress lives in the player&rsquo;s own browser, so a reload or a week between sessions does not lose the board. Where a setting genuinely does leak something — marking a guess letter by letter, or a maze that has to carry its whole map — the maker says so beside the option instead of quietly hoping nobody looks.',
+      'The makers try to take the fiddly parts off you. Disc scrambles are always solvable and never start with a name already in place. A trapped floor marked fair keeps re-laying its traps until a careful player can reason all the way across without guessing, and admits it when no such floor turns up. Blank spokes fill themselves with word-halves that look like real place names, which make the best filler. About 4,000 fantasy icons can go on a disc, in a maze cell, or on a pedestal, each credited as its license asks. Puzzles are saved in the browser and export to a file, and a finished link copies as Discord markdown or shortens on request.',
+    ],
+    media: {
+      images: [
+        { image: 'daedalus', alt: 'Seven stone discs of word-halves, their contacts rimmed in bronze', href: 'https://daedalus.invigoro.me' },
+        { image: 'daedalus-maze', alt: 'The maze maker, with the shortest way through traced from the entrance' },
+      ],
+    },
+    links: [
+      { href: 'https://daedalus.invigoro.me', label: 'Try it', primary: true },
+      { href: 'https://github.com/invigoro/dm-puzzle-maker', label: 'Source' },
+      { href: '/dm-tools.html', label: 'DM Tools shelf' },
+    ],
+  },
+  {
     id: 'racinggame',
     title: 'Kart Racing Game',
     role: 'Game designer & developer',

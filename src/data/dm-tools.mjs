@@ -47,6 +47,17 @@ export const shelves = [
         ],
       },
       {
+        name: 'Daedalus',
+        tag: 'Playable puzzles',
+        href: 'https://daedalus.invigoro.me',
+        shot: 'dm-daedalus',
+        alt: 'The Daedalus menu of puzzle kinds: turning discs, word guess, maze, trapped floor, pedestals',
+        body: [
+          'Five kinds of puzzle to build and hand over: turning stone discs that spell names where they meet, a word to guess, a maze to escape in the dark, a floor of trapped squares crossed by minesweeper&rsquo;s rules, and pedestals that each want the right object.',
+          'Make it, copy the player link, and they solve it in their own browser — on a phone at the table or between sessions. The link never holds the answer, and their progress survives a reload.',
+        ],
+      },
+      {
         name: 'RPG MegaMart',
         tag: 'Magic items',
         href: 'https://www.rpgmegamart.com',
