@@ -58,6 +58,17 @@ export const shelves = [
         ],
       },
       {
+        name: 'Minos',
+        tag: 'Dungeons',
+        href: 'https://minos.invigoro.me',
+        shot: 'dm-minos',
+        alt: 'The Minos editor: a volcano map of numbered rooms, rivers of lava, and pins, with one encounter open beside it',
+        body: [
+          'Named for the king who had Daedalus build the Labyrinth. Generates a dungeon in squares or hexes — fifteen kinds of place, from caves and crypts to sewers, ships, and an abandoned city — or lets you draw one by hand, with stairs joining one level to the next.',
+          'One click fills the rooms with encounters, traps, and loot to suit your party, by the 2014 or 2024 D&D rules or from your own lists for any other game. Reroll any part and it works around whatever you have changed; puzzles and inscriptions open in Daedalus and Stele. It is for your eyes only, with nothing the players need to see.',
+        ],
+      },
+      {
         name: 'RPG MegaMart',
         tag: 'Magic items',
         href: 'https://www.rpgmegamart.com',
